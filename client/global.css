@@ -1,0 +1,105 @@
+/** @import must precede all other statements */
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap");
+html{scroll-behavior:smooth}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /**
+   * Tailwind CSS theme
+   * tailwind.config.ts expects the following color variables to be expressed as HSL values.
+   * A different format will require also updating the theme in tailwind.config.ts.
+  */
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 218 45% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 218 40% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 218 40% 12%;
+
+    /* Brand: navy + gold */
+    --primary: 42 90% 49%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 218 45% 12%;
+
+    --muted: 210 28% 96%;
+    --muted-foreground: 215 16% 45%;
+
+    --accent: 42 90% 96%;
+    --accent-foreground: 218 45% 12%;
+
+    --destructive: 0 72% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 20% 88%;
+    --input: 214 20% 90%;
+    --ring: 42 90% 49%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 218 45% 12%;
+    --sidebar-primary: 42 90% 49%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 42 90% 96%;
+    --sidebar-accent-foreground: 218 45% 12%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 42 90% 49%;
+  }
+
+  .dark {
+    --background: 218 50% 6%;
+    --foreground: 210 40% 98%;
+
+    --card: 218 50% 8%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 218 50% 8%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 42 90% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 217 25% 18%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217 25% 18%;
+    --muted-foreground: 215 15% 70%;
+
+    --accent: 217 25% 18%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62% 35%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217 25% 18%;
+    --input: 217 25% 18%;
+    --ring: 42 90% 55%;
+
+    --sidebar-background: 218 40% 8%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 42 90% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 222 35% 12%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 222 35% 12%;
+    --sidebar-ring: 42 90% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
